@@ -53,3 +53,4 @@ A collection of helpful and free dev resources.
 - [Scrimba](https://scrimba.com)
 - [Udemy](https://www.udemy.com/)
 - [MDN web docs](https://developer.mozilla.org/en-US/)
+- [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers)
